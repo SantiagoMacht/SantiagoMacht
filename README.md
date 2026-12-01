@@ -27,3 +27,9 @@ Junior backend developer based in Tandil, Argentina (UTC−3). I build web appli
 **Contact**
 
 santimacht2468@gmail.com
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SantiagoMacht/SantiagoMacht/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SantiagoMacht/SantiagoMacht/output/github-snake.svg" />
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/SantiagoMacht/SantiagoMacht/output/github-snake.svg" />
+</picture>
